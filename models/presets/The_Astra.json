@@ -118,7 +118,7 @@
       "modelId": "full_panel_3_shelves",
       "catalogId": "full_panel_3_shelves",
       "socketStates": {},
-      "toggleStates": {}
+      "toggleStates": { "toggle_feet_center.019": false, "toggle_feet_edge.016": true }
     }
   ],
   "walls": [],
