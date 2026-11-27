@@ -99,7 +99,10 @@
           "on": true
         }
       },
-      "toggleStates": {}
+      "toggleStates": {
+        "toggle_feet_center.002": false,
+        "toggle_feet_edge.002": true
+      }
     },
     {
       "uid": "console_module_tv_1788373399131_qsi0",
@@ -114,7 +117,10 @@
       "modelId": "console_module_tv",
       "catalogId": "console_module_tv",
       "socketStates": {},
-      "toggleStates": {}
+      "toggleStates": {
+        "toggle_feet_center.001": false,
+        "toggle_feet_edge.001": true
+      }
     },
     {
       "uid": "header_square_1788373453799_ptfg",
