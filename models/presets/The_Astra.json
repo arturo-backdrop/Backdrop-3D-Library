@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "name": "The Astra",
   "savedAt": "2026-10-29T20:14:46.374Z",
   "manifestUrl": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/manifest.json",
@@ -94,7 +94,7 @@
       "kind": "model",
       "x": -0.7561548745941624,
       "z": 0.9553981193220094,
-      "rotY": 3.141592653589793,
+      "rotY": 6.283185307179586,
       "color": "#ffffff",
       "yOffset": 0,
       "parentUid": null,

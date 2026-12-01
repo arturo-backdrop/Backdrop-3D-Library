@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "name": "The Phoenix",
   "savedAt": "2026-09-02T23:08:38.224Z",
   "manifestUrl": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/manifest.json",
@@ -139,7 +139,7 @@
       "kind": "model",
       "x": 1.0016670778088153,
       "z": 0.9525067920781052,
-      "rotY": 9.42477796076938,
+      "rotY": 12.566370614359172,
       "color": "#ffffff",
       "yOffset": 0,
       "parentUid": null,
@@ -159,7 +159,7 @@
       "kind": "model",
       "x": 2.2046592516968557,
       "z": 0.952506792078105,
-      "rotY": 9.42477796076938,
+      "rotY": 12.566370614359172,
       "color": "#ffffff",
       "groupIds": [
         "line_1788375774142"
