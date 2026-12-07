@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "name": "The Alcove",
   "savedAt": "2026-10-29T22:07:57.227Z",
   "manifestUrl": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/manifest.json",
@@ -108,7 +108,7 @@
       "kind": "model",
       "x": -0.8442245271898907,
       "z": 0.894146958119495,
-      "rotY": 3.141592653589793,
+      "rotY": 6.283185307179586,
       "color": "#ffffff",
       "yOffset": 0,
       "parentUid": null,

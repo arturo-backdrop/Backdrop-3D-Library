@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "name": "The Apex",
   "savedAt": "2026-10-29T20:57:56.320Z",
   "manifestUrl": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/manifest.json",
@@ -227,7 +227,7 @@
       "kind": "model",
       "x": 0.23862992618365575,
       "z": 0.7895648352763343,
-      "rotY": 3.141592653589793,
+      "rotY": 6.283185307179586,
       "color": "#ffffff",
       "yOffset": 0,
       "parentUid": null,

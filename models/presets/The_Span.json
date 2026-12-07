@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "name": "The Span",
   "savedAt": "2026-10-29T20:44:01.102Z",
   "manifestUrl": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/manifest.json",
@@ -250,7 +250,7 @@
       "kind": "model",
       "x": -1.4924998360272181,
       "z": 0.9072556362316773,
-      "rotY": 3.141592653589793,
+      "rotY": 6.283185307179586,
       "color": "#ffffff",
       "yOffset": 0,
       "parentUid": null,

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "name": "The Diamond",
   "savedAt": "2026-10-29T20:50:23.110Z",
   "manifestUrl": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/manifest.json",
@@ -305,7 +305,7 @@
       "kind": "model",
       "x": -1.2622717310090228,
       "z": 0.7680339190056769,
-      "rotY": 3.141592653589793,
+      "rotY": 6.283185307179586,
       "color": "#ffffff",
       "yOffset": 0,
       "parentUid": null,

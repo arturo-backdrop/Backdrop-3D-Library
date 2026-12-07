@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "name": "Essence",
   "savedAt": "2026-10-29T22:06:57.307Z",
   "manifestUrl": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/manifest.json",
@@ -134,7 +134,7 @@
       "kind": "model",
       "x": -0.2763574818244041,
       "z": 0.5197578445615536,
-      "rotY": 3.141592653589793,
+      "rotY": 6.283185307179586,
       "color": "#ffffff",
       "yOffset": 0,
       "parentUid": null,
