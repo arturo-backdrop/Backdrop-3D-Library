@@ -1199,5 +1199,18 @@
     "price": 100,
     "paintable": false,
     "sockets": []
+  },
+  {
+    "id": "single_led_panel",
+    "name": "Single LED Panel",
+    "file": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/backdrops/Moduluxe/LED%20Panel.glb?v=1",
+    "category": "LED Panels",
+    "w": 0.48,
+    "d": 0.04,
+    "h": 0.48,
+    "color": "#ffffff",
+    "price": null,
+    "paintable": true,
+    "sockets": []
   }
 ]

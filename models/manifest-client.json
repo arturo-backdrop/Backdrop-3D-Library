@@ -675,6 +675,19 @@
       "height": 42.0,
       "model_url": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/props/prop_High_Table.glb",
       "image_url": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/thumbnails/Props/High%20Table.png"
+    },
+    {
+      "id": "single_led_panel",
+      "name": "Single LED Panel",
+      "category": "LED Panels",
+      "price": 0,
+      "color": "#ffffff",
+      "accessories": "",
+      "width": 18.9,
+      "depth": 1.57,
+      "height": 18.9,
+      "model_url": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/backdrops/Moduluxe/LED%20Panel.glb?v=1",
+      "image_url": ""
     }
   ],
   "accessories": [
