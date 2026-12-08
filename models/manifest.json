@@ -1211,6 +1211,7 @@
     "color": "#ffffff",
     "price": null,
     "paintable": true,
-    "sockets": []
+    "sockets": [],
+    "thumbnail": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/thumbnails/Moduluxe/LED%20Panel.png?v=1"
   }
 ]
