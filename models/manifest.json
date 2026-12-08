@@ -1186,5 +1186,18 @@
     "price": 2000,
     "paintable": false,
     "sockets": []
+  },
+  {
+    "id": "prop_gridwall",
+    "name": "Gridwall",
+    "file": "https://raw.githubusercontent.com/arturo-backdrop/Backdrop-3D-Library/main/models/backdrops/Quickzip/Gridwall.glb?v=4",
+    "category": "Props",
+    "w": 0.6,
+    "d": 0.0633,
+    "h": 1.83,
+    "color": "#111111",
+    "price": 100,
+    "paintable": false,
+    "sockets": []
   }
 ]
